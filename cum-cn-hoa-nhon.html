@@ -341,9 +341,17 @@
             Tra cứu đầy đủ thông số từng lô thuộc 5 phân khu <strong>CN1 – CN5</strong>: lộ giới đường (17,5m / 22,5m / Đường 2 làn), vỉa hè 6m, chiều rộng, chiều dài, diện tích và đặc điểm vị trí.
           </p>
         </div>
-        <button class="btn btn-mint" onclick="exportFilteredCSV()">
-          ⬇ Xuất file CSV (Theo bộ lọc)
-        </button>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a href="./downloads/bang-hang-cum-cn-hoa-nhon.xlsx" download="bang-hang-cum-cn-hoa-nhon.xlsx" class="btn btn-mint">
+            ⬇ Tải Excel (.xlsx)
+          </a>
+          <a href="./downloads/bang-hang-cum-cn-hoa-nhon.csv" download="bang-hang-cum-cn-hoa-nhon.csv" class="btn btn-outline">
+            ⬇ Tải CSV gốc
+          </a>
+          <button class="btn btn-outline" onclick="exportFilteredCSV()">
+            ⬇ Xuất CSV (Đang lọc)
+          </button>
+        </div>
       </div>
 
       <div class="kpi-grid">
