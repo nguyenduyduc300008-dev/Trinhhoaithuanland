@@ -1,0 +1,2567 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trinhhoaithuanland | Bất Động Sản Đà Nẵng — Golden Hills, Vinhomes Hải Vân Bay, Cụm CN Hoà Nhơn</title>
+  <meta name="description" content="trinhhoaithuanland — Kênh thông tin dự án, mua bán, cho thuê và ký gửi bất động sản uy tín tại Golden Hills, Vinhomes Hải Vân Bay và Cụm CN Hoà Nhơn." />
+
+  <!-- Google Fonts: Be Vietnam Pro (Chuyên biệt hỗ trợ đầy đủ dấu tiếng Việt sắc nét) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS — BẢNG MÀU THƯƠNG HIỆU TRINHHOAITHUANLAND
+       Trích xuất chính xác từ bảng màu cung cấp:
+       - Electric Mint : #08ffc8
+       - Blush Pearl    : #fff6f7
+       - Neutral Gray   : #dadada
+       - Deep Navy      : #204869
+    ========================================================================== */
+    :root {
+      --mint: #08ffc8;
+      --mint-soft: rgba(8, 255, 200, 0.16);
+      --mint-deep: #00b38b;        /* Dùng cho chữ/icon nhỏ trên nền sáng để đảm bảo độ tương phản WCAG */
+      --mint-hover: #00e6b3;
+
+      --blush: #fff6f7;
+      --surface: #ffffff;
+      --surface-alt: #f5f2f3;
+
+      --gray: #dadada;
+      --gray-soft: #ebebeb;
+
+      --navy: #204869;
+      --navy-deep: #143047;
+      --navy-light: #2d5e87;
+      --text-main: #18364f;
+      --text-muted: #526a7e;
+
+      --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+
+      --shadow-sm: 0 2px 10px rgba(32, 72, 105, 0.06);
+      --shadow-md: 0 10px 28px rgba(32, 72, 105, 0.10);
+      --shadow-lg: 0 20px 48px rgba(20, 48, 71, 0.18);
+
+      --transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET & TYPOGRAPHY (KHÔNG LỖI PHÔNG CHỮ TIẾNG VIỆT)
+    ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--blush);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-synthesis: none;
+      overflow-x: hidden;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      background: var(--mint);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      margin-top: 8px;
+      color: var(--text-muted);
+      max-width: 620px;
+      font-size: 1rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-mint {
+      background-color: var(--mint);
+      color: var(--navy-deep);
+      box-shadow: 0 6px 20px rgba(8, 255, 200, 0.32);
+    }
+
+    .btn-mint:hover {
+      background-color: var(--mint-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(8, 255, 200, 0.42);
+    }
+
+    .btn-navy {
+      background-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-navy:hover {
+      background-color: var(--navy-deep);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--gray);
+      color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--navy);
+      background-color: rgba(32, 72, 105, 0.05);
+    }
+
+    /* ==========================================================================
+       3. HEADER & NAVIGATION
+    ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 246, 247, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gray);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--navy);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(32, 72, 105, 0.2);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-name span {
+      color: var(--mint-deep);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--navy);
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      background-color: rgba(32, 72, 105, 0.07);
+      color: var(--navy-deep);
+    }
+
+    .nav-dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 240px;
+      background: var(--surface);
+      border: 1px solid var(--gray);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      padding: 8px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: var(--transition);
+      z-index: 50;
+    }
+
+    .nav-item:hover .nav-dropdown,
+    .nav-item:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-dropdown a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+
+    .nav-dropdown a:hover {
+      background-color: var(--blush);
+      color: var(--navy-deep);
+    }
+
+    .nav-dropdown .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--mint);
+      border: 1.5px solid var(--navy);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hotline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--gray);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--gray);
+      background: var(--surface);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION & SMART SEARCH BAR
+    ========================================================================== */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, #285880 100%);
+      color: #ffffff;
+      padding: 72px 0 88px;
+      overflow: hidden;
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(8, 255, 200, 0.22) 0%, rgba(8, 255, 200, 0) 70%);
+      top: -160px;
+      right: -100px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(8, 255, 200, 0.14);
+      border: 1px solid rgba(8, 255, 200, 0.45);
+      color: var(--mint);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 4.2vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+    }
+
+    .hero-title .highlight {
+      color: var(--mint);
+    }
+
+    .hero-subtitle {
+      font-size: 1.0625rem;
+      color: rgba(255, 246, 247, 0.86);
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(218, 218, 218, 0.22);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--mint);
+      line-height: 1.2;
+    }
+
+    .metric-item span {
+      font-size: 0.85rem;
+      color: rgba(255, 246, 247, 0.8);
+    }
+
+    /* Quick Hero Card */
+    .hero-showcase-card {
+      background: rgba(255, 246, 247, 0.08);
+      border: 1px solid rgba(255, 246, 247, 0.18);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-showcase-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--mint);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero-project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-project-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .hero-project-pill:hover {
+      background: rgba(8, 255, 200, 0.14);
+      border-color: var(--mint);
+      transform: translateX(4px);
+    }
+
+    .hero-project-pill h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .hero-project-pill p {
+      font-size: 0.8125rem;
+      color: rgba(255, 246, 247, 0.78);
+    }
+
+    .pill-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--navy-deep);
+      flex-shrink: 0;
+    }
+
+    /* Search Box Overlapping Hero Bottom */
+    .search-wrapper {
+      position: relative;
+      z-index: 10;
+      margin-top: -42px;
+    }
+
+    .search-panel {
+      background: var(--surface);
+      border: 1px solid var(--gray);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: 20px 24px 24px;
+    }
+
+    .search-tabs {
+      display: inline-flex;
+      background: var(--blush);
+      border: 1px solid var(--gray);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+
+    .search-tab {
+      padding: 8px 18px;
+      border-radius: 6px;
+      border: none;
+      background: transparent;
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .search-tab.active {
+      background: var(--navy);
+      color: var(--mint);
+    }
+
+    .search-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr auto;
+      gap: 12px;
+      align-items: end;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--gray);
+      background: var(--blush);
+      color: var(--navy-deep);
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--navy);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(8, 255, 200, 0.3);
+    }
+
+    /* ==========================================================================
+       5. TRƯỜNG DỰ ÁN (GOLDEN HILLS, VINHOMES HẢI VÂN BAY, CỤM CN HOÀ NHƠN)
+    ========================================================================== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1.5px solid var(--gray);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--navy);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .project-visual {
+      position: relative;
+      height: 210px;
+      background: var(--navy);
+      overflow: hidden;
+    }
+
+    .project-visual svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .project-status-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--navy-deep);
+      font-size: 0.75rem;
+      font-weight: 800;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    .project-category-badge {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(20, 48, 71, 0.85);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .project-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project-location {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--mint-deep);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .project-summary {
+      font-size: 0.9125rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .project-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 12px;
+      background: var(--blush);
+      border: 1px solid var(--gray);
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+      font-size: 0.8125rem;
+    }
+
+    .project-specs div span {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+    }
+
+    .project-specs div strong {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .project-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       6. MUA SẢN PHẨM & THUÊ (LISTING GRIDS + FILTER PILLS)
+    ========================================================================== */
+    .section-alt-band {
+      background-color: #ffffff;
+      border-top: 1px solid var(--gray);
+      border-bottom: 1px solid var(--gray);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gray);
+      background: var(--surface);
+      color: var(--navy);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--navy);
+    }
+
+    .filter-pill.active {
+      background: var(--navy);
+      color: var(--mint);
+      border-color: var(--navy);
+    }
+
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .listing-card {
+      background: var(--surface);
+      border: 1.5px solid var(--gray);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+    }
+
+    .section-alt-band .listing-card {
+      background: var(--blush);
+    }
+
+    .listing-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--navy);
+      box-shadow: var(--shadow-md);
+    }
+
+    .listing-thumb {
+      position: relative;
+      height: 170px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #ffffff;
+    }
+
+    .listing-top-tags {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tag-mode {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .tag-buy {
+      background: var(--mint);
+      color: var(--navy-deep);
+    }
+
+    .tag-rent {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    .tag-project {
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .listing-price-box {
+      background: rgba(20, 48, 71, 0.78);
+      backdrop-filter: blur(6px);
+      padding: 8px 12px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      align-self: flex-start;
+      border-left: 3px solid var(--mint);
+    }
+
+    .listing-price-box strong {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--mint);
+    }
+
+    .listing-price-box span {
+      font-size: 0.78rem;
+      color: rgba(255, 246, 247, 0.85);
+    }
+
+    .listing-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .listing-type {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--mint-deep);
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+
+    .listing-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+
+    .listing-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      padding: 10px 0;
+      border-top: 1px solid var(--gray);
+      border-bottom: 1px solid var(--gray);
+      margin-bottom: 14px;
+    }
+
+    .listing-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .listing-legal {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--gray-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1.5px dashed var(--gray);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       7. TIN TỨC THỊ TRƯỜNG
+    ========================================================================== */
+    .news-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 26px;
+    }
+
+    .news-featured {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .news-featured:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .news-featured-accent {
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(8, 255, 200, 0.28), transparent 70%);
+    }
+
+    .news-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--navy-deep);
+      font-size: 0.75rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      align-self: flex-start;
+    }
+
+    .news-featured h3 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.32;
+      margin-bottom: 14px;
+    }
+
+    .news-featured p {
+      color: rgba(255, 246, 247, 0.85);
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .news-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8125rem;
+      color: var(--mint);
+      font-weight: 600;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 16px;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .news-item {
+      background: var(--surface);
+      border: 1.5px solid var(--gray);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .news-item:hover {
+      border-color: var(--navy);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .news-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .news-item-cat {
+      color: var(--mint-deep);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .news-item-date {
+      color: var(--text-muted);
+    }
+
+    .news-item h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .news-item p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       8. ĐĂNG TIN BẤT ĐỘNG SẢN (INTERACTIVE FORM)
+    ========================================================================== */
+    .post-section-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .post-info-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .post-info-card h3 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+
+    .post-info-card h3 span {
+      color: var(--mint);
+    }
+
+    .post-benefits {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 26px 0;
+    }
+
+    .post-benefits li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9375rem;
+      color: rgba(255, 246, 247, 0.9);
+    }
+
+    .check-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--mint);
+      color: var(--navy-deep);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .post-support-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(8, 255, 200, 0.35);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .post-form-card {
+      background: var(--surface);
+      border: 1.5px solid var(--gray);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .form-row {
+      margin-bottom: 16px;
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .mode-option {
+      position: relative;
+    }
+
+    .mode-option input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .mode-option span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--gray);
+      background: var(--blush);
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .mode-option input:checked + span {
+      background: var(--navy);
+      color: var(--mint);
+      border-color: var(--navy);
+    }
+
+    /* ==========================================================================
+       9. FOOTER
+    ========================================================================== */
+    .site-footer {
+      background: var(--navy-deep);
+      color: rgba(255, 246, 247, 0.85);
+      padding: 64px 0 28px;
+      border-top: 4px solid var(--mint);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+      gap: 36px;
+      padding-bottom: 42px;
+      border-bottom: 1px solid rgba(218, 218, 218, 0.16);
+    }
+
+    .footer-title {
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--mint);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 24px;
+      font-size: 0.85rem;
+      color: rgba(255, 246, 247, 0.65);
+    }
+
+    /* ==========================================================================
+       10. MODALS & TOAST NOTIFICATION
+    ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 48, 71, 0.68);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      border: 1.5px solid var(--gray);
+      border-radius: var(--radius-lg);
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 30px;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.22s ease-out;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--gray);
+      background: var(--blush);
+      color: var(--navy);
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-close:hover {
+      background: var(--navy);
+      color: var(--mint);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--navy-deep);
+      color: #ffffff;
+      border-left: 4px solid var(--mint);
+      padding: 14px 20px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+      z-index: 3000;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transform: translateY(120px);
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       11. RESPONSIVE BREAKPOINTS
+    ========================================================================== */
+    @media (max-width: 1024px) {
+      .hero-content,
+      .news-layout,
+      .post-section-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid,
+      .listings-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .search-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu,
+      .hotline-pill {
+        display: none;
+      }
+
+      .nav-menu.open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: var(--blush);
+        border-bottom: 1.5px solid var(--gray);
+        padding: 16px 20px;
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        margin-top: 6px;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .projects-grid,
+      .listings-grid,
+      .search-grid,
+      .form-grid-2,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER / ĐIỀU HƯỚNG CHÍNH
+  ======================================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ trinhhoaithuanland">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M3 10.5L12 3L21 10.5V20C21 20.55 20.55 21 20 21H4C3.45 21 3 20.55 3 20V10.5Z" stroke="#08ffc8" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M9 21V13H15V21" stroke="#fff6f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">trinhhoaithuan<span>land</span></span>
+          <span class="brand-sub">Bất động sản Tây Bắc Đà Nẵng</span>
+        </div>
+      </a>
+
+      <nav aria-label="Menu chính">
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item">
+            <a href="#du-an" class="nav-link">
+              Dự án
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <div class="nav-dropdown">
+              <a href="#du-an" onclick="openProjectModal('golden-hills')">
+                <span>Golden Hills</span>
+                <span class="badge-dot"></span>
+              </a>
+              <a href="#du-an" onclick="openProjectModal('vinhomes-hai-van-bay')">
+                <span>Vinhomes Hải Vân Bay</span>
+                <span class="badge-dot"></span>
+              </a>
+              <a href="#du-an" onclick="openProjectModal('cum-cn-hoa-nhon')">
+                <span>Cụm CN Hoà Nhơn</span>
+                <span class="badge-dot"></span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="#mua-san-pham" class="nav-link">Mua Sản Phẩm</a></li>
+          <li class="nav-item"><a href="#thue" class="nav-link">Thuê</a></li>
+          <li class="nav-item"><a href="#tin-tuc" class="nav-link">Tin tức</a></li>
+          <li class="nav-item"><a href="#dang-tin" class="nav-link">Đăng tin</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0905000888" class="hotline-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00b38b" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          0905.000.888
+        </a>
+        <a href="#dang-tin" class="btn btn-mint">+ Đăng tin</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Mở menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#204869" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================================================================
+         HERO BANNER
+    ======================================================================= -->
+    <section class="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div>
+          <span class="hero-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
+            Chuyên trang BĐS Chiến lược Tây Bắc Đà Nẵng
+          </span>
+          <h1 class="hero-title">
+            An cư & Đầu tư bền vững cùng <span class="highlight">trinhhoaithuanland</span>
+          </h1>
+          <p class="hero-subtitle">
+            Cập nhật giỏ hàng trực tiếp, pháp lý minh bạch và thông tin quy hoạch mới nhất tại
+            <strong>Golden Hills</strong>, <strong>Vinhomes Hải Vân Bay</strong> và <strong>Cụm CN Hoà Nhơn</strong>.
+          </p>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>3+</strong>
+              <span>Đại dự án trọng điểm</span>
+            </div>
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>Sản phẩm kiểm duyệt pháp lý</span>
+            </div>
+            <div class="metric-item">
+              <strong>24/7</strong>
+              <span>Hỗ trợ mua bán & cho thuê</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-showcase-card" aria-label="Dự án tâm điểm">
+          <div class="hero-showcase-title">Tâm điểm tìm kiếm hôm nay</div>
+          <div class="hero-project-list">
+            <div class="hero-project-pill" onclick="openProjectModal('golden-hills')">
+              <div>
+                <h4>Golden Hills</h4>
+                <p>Đô thị sinh thái bên sông Cu Đê • Liên Chiểu</p>
+              </div>
+              <span class="pill-tag">Đất nền / Biệt thự</span>
+            </div>
+            <div class="hero-project-pill" onclick="openProjectModal('vinhomes-hai-van-bay')">
+              <div>
+                <h4>Vinhomes Hải Vân Bay</h4>
+                <p>Siêu quần thể nghỉ dưỡng Vịnh Hải Vân</p>
+              </div>
+              <span class="pill-tag">Nghỉ dưỡng biển</span>
+            </div>
+            <div class="hero-project-pill" onclick="openProjectModal('cum-cn-hoa-nhon')">
+              <div>
+                <h4>Cụm CN Hoà Nhơn</h4>
+                <p>Trung tâm công nghiệp & kho vận Hoà Vang</p>
+              </div>
+              <span class="pill-tag">Kho xưởng / Đất CN</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         THANH TÌM KIẾM THÔNG MINH
+    ======================================================================= -->
+    <div class="container search-wrapper">
+      <div class="search-panel">
+        <div class="search-tabs" role="tablist">
+          <button class="search-tab active" data-search-mode="buy" onclick="setSearchMode('buy', this)">Mua Sản Phẩm</button>
+          <button class="search-tab" data-search-mode="rent" onclick="setSearchMode('rent', this)">Thuê</button>
+          <button class="search-tab" data-search-mode="project" onclick="setSearchMode('project', this)">Dự án</button>
+        </div>
+
+        <form class="search-grid" onsubmit="handleHeroSearch(event)">
+          <div class="field-group">
+            <label for="searchKeyword">Từ khóa tìm kiếm</label>
+            <input id="searchKeyword" type="text" class="form-control" placeholder="Ví dụ: Lô góc, biệt thự biển, kho xưởng 1000m²..." />
+          </div>
+          <div class="field-group">
+            <label for="searchProject">Chọn Dự án</label>
+            <select id="searchProject" class="form-control">
+              <option value="all">Tất cả dự án</option>
+              <option value="Golden Hills">Golden Hills</option>
+              <option value="Vinhomes Hải Vân Bay">Vinhomes Hải Vân Bay</option>
+              <option value="Cụm CN Hoà Nhơn">Cụm CN Hoà Nhơn</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="searchType">Loại sản phẩm</label>
+            <select id="searchType" class="form-control">
+              <option value="all">Tất cả loại hình</option>
+              <option value="Đất nền">Đất nền</option>
+              <option value="Biệt thự">Biệt thự</option>
+              <option value="Nhà phố / Shophouse">Nhà phố / Shophouse</option>
+              <option value="Kho xưởng / Đất CN">Kho xưởng / Đất CN</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-navy" style="height: 46px;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#08ffc8" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            Tìm kiếm
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         1. TRƯỜNG DỰ ÁN (GOLDEN HILLS, VINHOMES HẢI VÂN BAY, CỤM CN HOÀ NHƠN)
+    ======================================================================= -->
+    <section id="du-an" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Trường Dự Án Trọng Điểm</span>
+            <h2 class="section-title">3 Dự án chiến lược tại Đà Nẵng</h2>
+            <p class="section-desc">
+              Hệ sinh thái sản phẩm đa dạng từ đô thị sinh thái, tổ hợp nghỉ dưỡng vịnh biển đến hạ tầng công nghiệp logistics.
+            </p>
+          </div>
+          <a href="#dang-tin" class="btn btn-outline">Ký gửi sản phẩm dự án →</a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Dự án 1: Golden Hills -->
+          <article class="project-card">
+            <div class="project-visual">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="ghGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#143047"/>
+                    <stop offset="100%" stop-color="#204869"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="220" fill="url(#ghGrad)"/>
+                <circle cx="320" cy="52" r="34" fill="#08ffc8" fill-opacity="0.22"/>
+                <path d="M0 170 Q100 135 200 160 T400 145 L400 220 L0 220 Z" fill="#08ffc8" fill-opacity="0.25"/>
+                <path d="M0 185 Q140 165 260 185 T400 175 L400 220 L0 220 Z" fill="#fff6f7" fill-opacity="0.14"/>
+                <rect x="46" y="96" width="54" height="74" rx="4" fill="#fff6f7" fill-opacity="0.9"/>
+                <rect x="112" y="76" width="66" height="94" rx="4" fill="#08ffc8"/>
+                <rect x="192" y="108" width="52" height="62" rx="4" fill="#dadada"/>
+                <path d="M40 170 H260" stroke="#08ffc8" stroke-width="2.5"/>
+              </svg>
+              <span class="project-status-badge">Đã có sổ đỏ từng lô</span>
+              <span class="project-category-badge">Đô thị sinh thái</span>
+            </div>
+            <div class="project-body">
+              <div class="project-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Liên Chiểu, TP. Đà Nẵng
+              </div>
+              <h3 class="project-title">Golden Hills</h3>
+              <p class="project-summary">
+                Đại đô thị sinh thái quy mô 381 ha ôm trọn dòng sông Cu Đê thơ mộng, kết nối trực tiếp trục Nguyễn Tất Thành nối dài và khu công nghệ cao.
+              </p>
+              <div class="project-specs">
+                <div><span>Quy mô</span><strong>381 ha (Phân khu A–E)</strong></div>
+                <div><span>Sản phẩm</span><strong>Đất nền & Biệt thự</strong></div>
+                <div><span>Giá tham khảo</span><strong>Từ 2.4 tỷ/lô</strong></div>
+                <div><span>Pháp lý</span><strong>Sổ hồng lâu dài</strong></div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-navy" onclick="openProjectModal('golden-hills')">Chi tiết dự án</button>
+                <button class="btn btn-outline" onclick="jumpToProjectListings('Golden Hills')">Xem giỏ hàng</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dự án 2: Vinhomes Hải Vân Bay -->
+          <article class="project-card">
+            <div class="project-visual">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="vhGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#204869"/>
+                    <stop offset="100%" stop-color="#143047"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="220" fill="url(#vhGrad)"/>
+                <path d="M0 150 L95 75 L185 130 L270 62 L400 140 L400 220 L0 220 Z" fill="#fff6f7" fill-opacity="0.12"/>
+                <path d="M0 165 Q100 148 200 165 T400 160 L400 220 L0 220 Z" fill="#08ffc8" fill-opacity="0.88"/>
+                <path d="M0 185 Q120 175 240 190 T400 180 L400 220 L0 220 Z" fill="#fff6f7" fill-opacity="0.25"/>
+                <circle cx="290" cy="64" r="24" fill="#08ffc8"/>
+                <rect x="82" y="120" width="90" height="44" rx="6" fill="#fff6f7"/>
+                <rect x="96" y="132" width="22" height="18" fill="#204869"/>
+                <rect x="132" y="132" width="22" height="18" fill="#204869"/>
+              </svg>
+              <span class="project-status-badge">Siêu dự án Vịnh biển</span>
+              <span class="project-category-badge">Đô thị & Nghỉ dưỡng</span>
+            </div>
+            <div class="project-body">
+              <div class="project-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Vịnh Hải Vân – Liên Chiểu, Đà Nẵng
+              </div>
+              <h3 class="project-title">Vinhomes Hải Vân Bay</h3>
+              <p class="project-summary">
+                Tổ hợp du lịch nghỉ dưỡng và đô thị biển đẳng cấp quốc tế dưới chân đèo Hải Vân, sở hữu bãi tắm riêng tư và hạ tầng cảng liên vùng.
+              </p>
+              <div class="project-specs">
+                <div><span>Vị thế</span><strong>Tựa sơn hướng hải</strong></div>
+                <div><span>Sản phẩm</span><strong>Biệt thự, Shophouse</strong></div>
+                <div><span>Giá tham khảo</span><strong>Liên hệ bảng giá</strong></div>
+                <div><span>Tiềm năng</span><strong>Khai thác du lịch 4 mùa</strong></div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-navy" onclick="openProjectModal('vinhomes-hai-van-bay')">Chi tiết dự án</button>
+                <button class="btn btn-outline" onclick="jumpToProjectListings('Vinhomes Hải Vân Bay')">Xem giỏ hàng</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dự án 3: Cụm CN Hoà Nhơn -->
+          <article class="project-card">
+            <div class="project-visual">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="220" fill="#183854"/>
+                <path d="M35 170 V102 L95 78 V102 L155 78 V102 L215 78 V170 Z" fill="#fff6f7" fill-opacity="0.92"/>
+                <rect x="235" y="100" width="120" height="70" rx="4" fill="#08ffc8"/>
+                <rect x="55" y="130" width="34" height="40" fill="#204869"/>
+                <rect x="115" y="130" width="34" height="40" fill="#204869"/>
+                <rect x="255" y="122" width="80" height="22" rx="3" fill="#204869"/>
+                <path d="M0 170 H400" stroke="#dadada" stroke-width="4"/>
+                <path d="M20 192 H380" stroke="#08ffc8" stroke-width="2" stroke-dasharray="10 8"/>
+              </svg>
+              <span class="project-status-badge">Sẵn hạ tầng giao thông</span>
+              <span class="project-category-badge">Công nghiệp & Logistics</span>
+            </div>
+            <div class="project-body">
+              <div class="project-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Hoà Vang, TP. Đà Nẵng
+              </div>
+              <h3 class="project-title">Cụm CN Hoà Nhơn</h3>
+              <p class="project-summary">
+                Cửa ngõ kết nối cao tốc La Sơn – Tuý Loan & Quốc lộ 14B, tâm điểm phát triển kho bãi logistics, nhà xưởng sản xuất sạch và dịch vụ vận tải.
+              </p>
+              <div class="project-specs">
+                <div><span>Hạ tầng</span><strong>Đường container 24m</strong></div>
+                <div><span>Sản phẩm</span><strong>Đất CN, Kho xưởng</strong></div>
+                <div><span>Diện tích</span><strong>500m² – 10.000m²</strong></div>
+                <div><span>Phù hợp</span><strong>Logistics, Xưởng SX</strong></div>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-navy" onclick="openProjectModal('cum-cn-hoa-nhon')">Chi tiết dự án</button>
+                <button class="btn btn-outline" onclick="jumpToProjectListings('Cụm CN Hoà Nhơn')">Xem giỏ hàng</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. MUA SẢN PHẨM
+    ======================================================================= -->
+    <section id="mua-san-pham" class="section section-alt-band">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Giao dịch trực tiếp</span>
+            <h2 class="section-title">Mua Sản Phẩm</h2>
+            <p class="section-desc">
+              Danh sách đất nền, biệt thự, shophouse và quỹ đất công nghiệp đang chào bán chính chủ với giá tốt.
+            </p>
+          </div>
+          <a href="#dang-tin" class="btn btn-navy">+ Ký gửi bán nhanh</a>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="buyProjectFilters">
+            <button class="filter-pill active" data-project="all" onclick="filterBuyByProject('all', this)">Tất cả dự án</button>
+            <button class="filter-pill" data-project="Golden Hills" onclick="filterBuyByProject('Golden Hills', this)">Golden Hills</button>
+            <button class="filter-pill" data-project="Vinhomes Hải Vân Bay" onclick="filterBuyByProject('Vinhomes Hải Vân Bay', this)">Vinhomes Hải Vân Bay</button>
+            <button class="filter-pill" data-project="Cụm CN Hoà Nhơn" onclick="filterBuyByProject('Cụm CN Hoà Nhơn', this)">Cụm CN Hoà Nhơn</button>
+          </div>
+
+          <select id="buyTypeFilter" class="form-control" style="max-width: 230px;" onchange="renderBuyListings()">
+            <option value="all">Mọi loại sản phẩm</option>
+            <option value="Đất nền">Đất nền</option>
+            <option value="Biệt thự">Biệt thự</option>
+            <option value="Nhà phố / Shophouse">Nhà phố / Shophouse</option>
+            <option value="Kho xưởng / Đất CN">Kho xưởng / Đất CN</option>
+          </select>
+        </div>
+
+        <div class="listings-grid" id="buyListingsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. THUÊ BẤT ĐỘNG SẢN
+    ======================================================================= -->
+    <section id="thue" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Cho thuê dài hạn & Ngắn hạn</span>
+            <h2 class="section-title">Thuê Nhà, Biệt thự & Kho xưởng</h2>
+            <p class="section-desc">
+              Không gian an cư tiện nghi tại Golden Hills, nghỉ dưỡng tại Vinhomes Hải Vân Bay hoặc thuê kho bãi tiêu chuẩn tại Cụm CN Hoà Nhơn.
+            </p>
+          </div>
+          <a href="#dang-tin" class="btn btn-outline">Đăng tin cho thuê →</a>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="rentProjectFilters">
+            <button class="filter-pill active" data-project="all" onclick="filterRentByProject('all', this)">Tất cả dự án</button>
+            <button class="filter-pill" data-project="Golden Hills" onclick="filterRentByProject('Golden Hills', this)">Golden Hills</button>
+            <button class="filter-pill" data-project="Vinhomes Hải Vân Bay" onclick="filterRentByProject('Vinhomes Hải Vân Bay', this)">Vinhomes Hải Vân Bay</button>
+            <button class="filter-pill" data-project="Cụm CN Hoà Nhơn" onclick="filterRentByProject('Cụm CN Hoà Nhơn', this)">Cụm CN Hoà Nhơn</button>
+          </div>
+        </div>
+
+        <div class="listings-grid" id="rentListingsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. TIN TỨC THỊ TRƯỜNG
+    ======================================================================= -->
+    <section id="tin-tuc" class="section section-alt-band">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Góc nhìn chuyên sâu</span>
+            <h2 class="section-title">Tin tức & Quy hoạch</h2>
+            <p class="section-desc">
+              Theo dõi biến động hạ tầng Tây Bắc Đà Nẵng, tiến độ cảng Liên Chiểu và cơ hội đầu tư mới nhất.
+            </p>
+          </div>
+        </div>
+
+        <div class="news-layout">
+          <article class="news-featured" onclick="openNewsModal(0)">
+            <div class="news-featured-accent"></div>
+            <div>
+              <span class="news-tag">Tiêu điểm hạ tầng</span>
+              <h3>Đà Nẵng đẩy nhanh trục cảng Liên Chiểu & Khu thương mại tự do: Cú hích lớn cho Golden Hills và Vinhomes Hải Vân Bay</h3>
+              <p>
+                Hạ tầng giao thông kết nối vùng Tây Bắc cùng hệ thống cao tốc La Sơn – Tuý Loan đang biến trục Golden Hills – Hải Vân Bay – Hoà Nhơn thành cực tăng trưởng mới của thị trường bất động sản miền Trung.
+              </p>
+            </div>
+            <div class="news-meta">
+              <span>27/11/2026 • Phân tích thị trường</span>
+              <span>Đọc chi tiết →</span>
+            </div>
+          </article>
+
+          <div class="news-list">
+            <article class="news-item" onclick="openNewsModal(1)">
+              <div class="news-item-top">
+                <span class="news-item-cat">Golden Hills</span>
+                <span class="news-item-date">25/11/2026</span>
+              </div>
+              <h4>Cập nhật thanh khoản phân khu A, B Golden Hills cuối năm: Tỷ suất lấp đầy dân cư tăng mạnh</h4>
+              <p>Các trục đường 7m5 và 10m5 ven sông Cu Đê ghi nhận lượng giao dịch ở thực và mở văn phòng tăng đều.</p>
+            </article>
+
+            <article class="news-item" onclick="openNewsModal(2)">
+              <div class="news-item-top">
+                <span class="news-item-cat">Vinhomes Hải Vân Bay</span>
+                <span class="news-item-date">22/11/2026</span>
+              </div>
+              <h4>Sức hút mô hình đô thị nghỉ dưỡng Vịnh Hải Vân: Bất động sản hàng hiệu dẫn dắt dòng vốn</h4>
+              <p>Lợi thế địa hình vịnh biển biệt lập giúp phân khúc biệt thự và shophouse biển trở thành tài sản tích sản hàng đầu.</p>
+            </article>
+
+            <article class="news-item" onclick="openNewsModal(3)">
+              <div class="news-item-top">
+                <span class="news-item-cat">Cụm CN Hoà Nhơn</span>
+                <span class="news-item-date">18/11/2026</span>
+              </div>
+              <h4>Nhu cầu thuê kho vận & nhà xưởng tại Cụm CN Hoà Nhơn tăng 25% nhờ kết nối Quốc lộ 14B</h4>
+              <p>Các doanh nghiệp logistics ưu tiên vị trí trung chuyển thuận lợi gần tuyến tránh Nam Hải Vân và cao tốc.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. ĐĂNG TIN BẤT ĐỘNG SẢN
+    ======================================================================= -->
+    <section id="dang-tin" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Ký gửi & Đăng tin miễn phí</span>
+            <h2 class="section-title">Đăng tin bất động sản</h2>
+            <p class="section-desc">
+              Chủ nhà, nhà đầu tư có thể đăng tin bán hoặc cho thuê ngay lập tức. Tin đăng được hiển thị trực tiếp lên hệ thống.
+            </p>
+          </div>
+        </div>
+
+        <div class="post-section-grid">
+          <div class="post-info-card">
+            <div>
+              <h3>Tiếp cận đúng khách hàng quan tâm tại <span>trinhhoaithuanland</span></h3>
+              <p style="color: rgba(255, 246, 247, 0.82); font-size: 0.95rem;">
+                Hệ thống phân loại chuyên sâu theo từng dự án trọng điểm giúp bất động sản của bạn kết nối đúng người mua, người thuê có nhu cầu thực.
+              </p>
+              <ul class="post-benefits">
+                <li>
+                  <span class="check-circle">✓</span>
+                  <div><strong>Hiển thị tức thì:</strong> Tin đăng của bạn xuất hiện ngay tại mục Mua Sản Phẩm hoặc Thuê để kiểm tra trực quan.</div>
+                </li>
+                <li>
+                  <span class="check-circle">✓</span>
+                  <div><strong>Thẩm định giá & pháp lý:</strong> Đội ngũ chuyên viên hỗ trợ rà soát quy hoạch, sổ đỏ và định giá sát thị trường.</div>
+                </li>
+                <li>
+                  <span class="check-circle">✓</span>
+                  <div><strong>Phân khúc đa dạng:</strong> Hỗ trợ từ đất nền Golden Hills, sản phẩm Vinhomes Hải Vân Bay đến kho xưởng Cụm CN Hoà Nhơn.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="post-support-box">
+              <div style="font-size: 0.8rem; text-transform: uppercase; color: var(--mint); font-weight: 700; margin-bottom: 4px;">
+                Tổng đài ký gửi nhanh
+              </div>
+              <div style="font-size: 1.25rem; font-weight: 800; color: #ffffff;">
+                0905.000.888 (Zalo / Hotline)
+              </div>
+              <div style="font-size: 0.85rem; color: rgba(255, 246, 247, 0.78);">
+                Email: lienhe@trinhhoaithuanland.vn
+              </div>
+            </div>
+          </div>
+
+          <div class="post-form-card">
+            <form id="postListingForm" onsubmit="handlePostSubmit(event)">
+              <div class="form-row">
+                <label style="display:block; font-size:0.78rem; font-weight:700; color:var(--navy); margin-bottom:8px; text-transform:uppercase;">
+                  1. Nhu cầu giao dịch
+                </label>
+                <div class="mode-switch">
+                  <label class="mode-option">
+                    <input type="radio" name="postMode" value="buy" checked />
+                    <span>Cần Bán (Mua Sản Phẩm)</span>
+                  </label>
+                  <label class="mode-option">
+                    <input type="radio" name="postMode" value="rent" />
+                    <span>Cho Thuê (Mục Thuê)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label for="postProject">2. Thuộc Dự án *</label>
+                  <select id="postProject" class="form-control" required>
+                    <option value="Golden Hills">Golden Hills</option>
+                    <option value="Vinhomes Hải Vân Bay">Vinhomes Hải Vân Bay</option>
+                    <option value="Cụm CN Hoà Nhơn">Cụm CN Hoà Nhơn</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label for="postType">3. Loại bất động sản *</label>
+                  <select id="postType" class="form-control" required>
+                    <option value="Đất nền">Đất nền</option>
+                    <option value="Nhà phố / Shophouse">Nhà phố / Shophouse</option>
+                    <option value="Biệt thự">Biệt thự</option>
+                    <option value="Kho xưởng / Đất CN">Kho xưởng / Đất CN</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row field-group">
+                <label for="postTitle">4. Tiêu đề tin đăng *</label>
+                <input id="postTitle" type="text" class="form-control" required placeholder="VD: Chính chủ bán lô góc phân khu A Golden Hills đường 10m5..." />
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label for="postPrice">5. Giá đề xuất *</label>
+                  <input id="postPrice" type="text" class="form-control" required placeholder="VD: 3.1 tỷ hoặc 25 triệu/tháng" />
+                </div>
+                <div class="field-group">
+                  <label for="postArea">6. Diện tích (m²) *</label>
+                  <input id="postArea" type="number" min="10" class="form-control" required placeholder="VD: 125" />
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label for="postLegal">7. Pháp lý / Hướng</label>
+                  <input id="postLegal" type="text" class="form-control" placeholder="VD: Sổ đỏ lâu dài • Đông Nam" />
+                </div>
+                <div class="field-group">
+                  <label for="postPhone">8. Số điện thoại liên hệ *</label>
+                  <input id="postPhone" type="tel" class="form-control" required placeholder="VD: 0905123456" />
+                </div>
+              </div>
+
+              <div class="form-row field-group">
+                <label for="postDesc">9. Mô tả chi tiết</label>
+                <textarea id="postDesc" rows="3" class="form-control" placeholder="Mô tả vị trí lô đất, tiện ích xung quanh, thời hạn thuê hoặc điều kiện bàn giao..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-mint" style="width: 100%; padding: 14px; font-size: 1rem;">
+                Đăng tin lên hệ thống ngay
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+  ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 14px;">
+            <div class="brand-mark" style="background: var(--mint);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M3 10.5L12 3L21 10.5V20C21 20.55 20.55 21 20 21H4C3.45 21 3 20.55 3 20V10.5Z" stroke="#143047" stroke-width="2.2"/>
+                <path d="M9 21V13H15V21" stroke="#143047" stroke-width="2.2"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color:#ffffff;">trinhhoaithuan<span style="color:var(--mint);">land</span></span>
+              <span class="brand-sub" style="color:rgba(255,246,247,0.7);">Uy tín tạo nên giá trị</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            Đơn vị tư vấn, phân phối và ký gửi bất động sản chuyên sâu khu vực Tây Bắc Đà Nẵng: Golden Hills, Vinhomes Hải Vân Bay và Cụm CN Hoà Nhơn.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Trường Dự án</h4>
+          <ul class="footer-links">
+            <li><a href="#du-an" onclick="openProjectModal('golden-hills')">Golden Hills</a></li>
+            <li><a href="#du-an" onclick="openProjectModal('vinhomes-hai-van-bay')">Vinhomes Hải Vân Bay</a></li>
+            <li><a href="#du-an" onclick="openProjectModal('cum-cn-hoa-nhon')">Cụm CN Hoà Nhơn</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Danh mục</h4>
+          <ul class="footer-links">
+            <li><a href="#mua-san-pham">Mua Sản Phẩm</a></li>
+            <li><a href="#thue">Thuê Bất Động Sản</a></li>
+            <li><a href="#tin-tuc">Tin tức thị trường</a></li>
+            <li><a href="#dang-tin">Đăng tin ký gửi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Liên hệ</h4>
+          <ul class="footer-links">
+            <li>Văn phòng: Trục đường Nguyễn Tất Thành nối dài, Liên Chiểu, Đà Nẵng</li>
+            <li>Hotline: <strong style="color:var(--mint);">0905.000.888</strong></li>
+            <li>Email: lienhe@trinhhoaithuanland.vn</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 trinhhoaithuanland. Bảo lưu mọi quyền.</span>
+        <span>Thiết kế tối ưu trải nghiệm UI/UX & chuẩn hiển thị tiếng Việt.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL CHI TIẾT DỰ ÁN / SẢN PHẨM / TIN TỨC
+  ======================================================================= -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" onclick="closeModal()" aria-label="Đóng cửa sổ">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastMsg">Thông báo</div>
+
+  <!-- ======================================================================
+       JAVASCRIPT — QUẢN LÝ DỮ LIỆU & TƯƠNG TÁC
+  ======================================================================= -->
+  <script>
+    // 1. Dữ liệu chi tiết 3 dự án trọng điểm
+    const PROJECTS_DATA = {
+      'golden-hills': {
+        name: 'Golden Hills',
+        location: 'Phường Hoà Hiệp Nam & Hoà Hiệp Bắc, Q. Liên Chiểu, Đà Nẵng',
+        category: 'Đô thị sinh thái',
+        scale: '381 ha (Phân khu A, B, C, D, E & Đảo VIP)',
+        products: 'Đất nền liền kề (125m² – 150m²), Shophouse trục 34m, Biệt thự ven sông (250m² – 500m²)',
+        legal: 'Đã có Sổ hồng riêng từng nền, sở hữu lâu dài',
+        highlights: [
+          'Tuyến đường Nguyễn Tất Thành nối dài kết nối trực tiếp Khu Công Nghệ Cao & Cảng Liên Chiểu.',
+          'Thiết kế quy hoạch bởi SOM (Mỹ) với mật độ cây xanh và mặt nước ven sông Cu Đê.',
+          'Hạ tầng điện âm hoàn thiện, trường học, công viên và khu thể thao hiện hữu.'
+        ]
+      },
+      'vinhomes-hai-van-bay': {
+        name: 'Vinhomes Hải Vân Bay',
+        location: 'Vịnh Hải Vân (Khu vực Làng Vân), Q. Liên Chiểu, Đà Nẵng',
+        category: 'Tổ hợp Đô thị & Nghỉ dưỡng biển',
+        scale: 'Đại đô thị nghỉ dưỡng ven vịnh quy mô tầm cỡ quốc tế',
+        products: 'Biệt thự biển, Dinh thự hướng vịnh, Shophouse thương mại, Căn hộ nghỉ dưỡng',
+        legal: 'Quy hoạch chuẩn quốc tế, lộ trình pháp lý minh bạch',
+        highlights: [
+          'Địa thế phong thủy "Tựa sơn hướng hải" độc bản dưới chân đèo Hải Vân.',
+          'Bãi biển riêng biệt, bến du thuyền, tổ hợp giải trí và resort 5 sao.',
+          'Đón đầu dòng khách du lịch quốc tế và chuyên gia làm việc tại Khu thương mại tự do Đà Nẵng.'
+        ]
+      },
+      'cum-cn-hoa-nhon': {
+        name: 'Cụm CN Hoà Nhơn',
+        location: 'Xã Hoà Nhơn, Huyện Hoà Vang, TP. Đà Nẵng',
+        category: 'Bất động sản Công nghiệp & Kho vận',
+        scale: 'Quy hoạch đồng bộ cho sản xuất sạch, kho bãi & logistics',
+        products: 'Đất công nghiệp san lấp sẵn, Nhà xưởng tiêu chuẩn cao tầng, Kho trung chuyển',
+        legal: 'Hồ sơ thuê/chuyển nhượng đất cụm công nghiệp rõ ràng, hỗ trợ thủ tục đầu tư',
+        highlights: [
+          'Nằm ngay nút giao chiến lược Quốc lộ 14B và Cao tốc La Sơn – Tuý Loan.',
+          'Đường nội bộ tải trọng nặng, xe container 40 feet ra vào thuận tiện 24/7.',
+          'Nguồn điện 3 pha công suất lớn, hệ thống PCCC và xử lý nước thải tập trung.'
+        ]
+      }
+    };
+
+    // 2. Dữ liệu Mua Sản Phẩm
+    const buyListings = [
+      {
+        id: 'b1',
+        project: 'Golden Hills',
+        type: 'Đất nền',
+        title: 'Bán lô đất đẹp Phân khu A Golden Hills, đường 7m5 sạch đẹp gần sông Cu Đê',
+        price: '2.55 tỷ',
+        unitNote: '~20.4 triệu/m²',
+        area: 125,
+        legal: 'Sổ đỏ lâu dài • Đông Nam',
+        desc: 'Vị trí đối diện công viên cây xanh, hạ tầng hoàn thiện, xây nhà ở hoặc đầu tư sinh lời ngay.'
+      },
+      {
+        id: 'b2',
+        project: 'Golden Hills',
+        type: 'Biệt thự',
+        title: 'Biệt thự Đảo VIP Golden Hills view sông Cu Đê, không gian nghỉ dưỡng riêng tư',
+        price: '7.8 tỷ',
+        unitNote: 'Thương lượng chính chủ',
+        area: 300,
+        legal: 'Sổ hồng riêng • 2 mặt thoáng',
+        desc: 'Khu biệt lập an ninh 24/7, khuôn viên sân vườn rộng rãi, cách biển Xuân Thiều chỉ 5 phút.'
+      },
+      {
+        id: 'b3',
+        project: 'Vinhomes Hải Vân Bay',
+        type: 'Biệt thự',
+        title: 'Suất ưu tiên Biệt thự hướng Vịnh Vinhomes Hải Vân Bay — Quỹ căn đẹp đợt đầu',
+        price: 'Liên hệ',
+        unitNote: 'Nhận bảng giá CĐT',
+        area: 280,
+        legal: 'Đăng ký suất ưu tiên',
+        desc: 'Tầm nhìn trực diện Vịnh Hải Vân, bàn giao tiêu chuẩn 5 sao, tiềm năng khai thác lưu trú cao cấp.'
+      },
+      {
+        id: 'b4',
+        project: 'Vinhomes Hải Vân Bay',
+        type: 'Nhà phố / Shophouse',
+        title: 'Shophouse trục thương mại chính Vinhomes Hải Vân Bay — Đón dòng khách du lịch',
+        price: 'Liên hệ',
+        unitNote: 'Chính sách ưu đãi tốt',
+        area: 140,
+        legal: 'Hồ sơ chuẩn chủ đầu tư',
+        desc: 'Thiết kế tối ưu vừa kinh doanh F&B/lưu trú vừa tích sản dài hạn tại tâm điểm vịnh biển.'
+      },
+      {
+        id: 'b5',
+        project: 'Cụm CN Hoà Nhơn',
+        type: 'Kho xưởng / Đất CN',
+        title: 'Chuyển nhượng lô đất công nghiệp 2.000m² tại Cụm CN Hoà Nhơn — Mặt tiền 40m',
+        price: '9.2 tỷ',
+        unitNote: '~4.6 triệu/m²',
+        area: 2000,
+        legal: 'Pháp lý CN đầy đủ',
+        desc: 'Đã san lấp bằng phẳng, trạm biến áp ngay sát ranh đất, phù hợp làm kho trung chuyển logistics.'
+      },
+      {
+        id: 'b6',
+        project: 'Cụm CN Hoà Nhơn',
+        type: 'Kho xưởng / Đất CN',
+        title: 'Bán nhà xưởng xây mới 1.200m² kèm văn phòng điều hành tại Cụm CN Hoà Nhơn',
+        price: '7.6 tỷ',
+        unitNote: 'Vào vận hành ngay',
+        area: 1200,
+        legal: 'PCCC nghiệm thu • Điện 3 pha',
+        desc: 'Kết cấu khung thép tiền chế cao 9m, nền bê tông chịu tải nặng, xe đầu kéo quay đầu thoải mái.'
+      }
+    ];
+
+    // 3. Dữ liệu Thuê
+    const rentListings = [
+      {
+        id: 'r1',
+        project: 'Golden Hills',
+        type: 'Nhà phố / Shophouse',
+        title: 'Cho thuê Shophouse 3 tầng mặt tiền trục 34m Golden Hills — Phù hợp làm văn phòng',
+        price: '16 triệu/tháng',
+        unitNote: 'Cọc 2 tháng • HĐ dài hạn',
+        area: 150,
+        legal: 'Full nội thất cơ bản',
+        desc: 'Tầng 1 thông suốt tiện kinh doanh/showroom, tầng 2-3 bố trí 4 phòng làm việc hoặc ở.'
+      },
+      {
+        id: 'r2',
+        project: 'Golden Hills',
+        type: 'Biệt thự',
+        title: 'Cho thuê Biệt thự sân vườn Golden Hills 4PN cho chuyên gia KCN & Khu CNC',
+        price: '24 triệu/tháng',
+        unitNote: 'Bao phí quản lý 6 tháng',
+        area: 250,
+        legal: 'Nội thất cao cấp',
+        desc: 'Không gian yên tĩnh nhiều cây xanh, gara ô tô rộng, an ninh 24/7.'
+      },
+      {
+        id: 'r3',
+        project: 'Vinhomes Hải Vân Bay',
+        type: 'Biệt thự',
+        title: 'Nhận đặt lịch thuê Villa nghỉ dưỡng Vịnh Hải Vân (Khai thác theo tuần / tháng)',
+        price: 'Thỏa thuận',
+        unitNote: 'Dịch vụ quản gia riêng',
+        area: 320,
+        legal: 'Tiêu chuẩn Resort 5*',
+        desc: 'Phù hợp đón tiếp đối tác cấp cao hoặc kỳ nghỉ gia đình dài ngày bên bờ vịnh riêng tư.'
+      },
+      {
+        id: 'r4',
+        project: 'Cụm CN Hoà Nhơn',
+        type: 'Kho xưởng / Đất CN',
+        title: 'Cho thuê kho xưởng tiêu chuẩn 1.500m² tại Cụm CN Hoà Nhơn gần cao tốc Tuý Loan',
+        price: '65 triệu/tháng',
+        unitNote: 'Hợp đồng 3 – 5 năm',
+        area: 1500,
+        legal: 'PCCC tự động • Dock nâng hạ',
+        desc: 'Kho cao thoáng chống nóng, xe container 40ft ra vào ngày đêm không cấm tải.'
+      },
+      {
+        id: 'r5',
+        project: 'Cụm CN Hoà Nhơn',
+        type: 'Kho xưởng / Đất CN',
+        title: 'Cho thuê bãi tập kết vật liệu & container 3.000m² Cụm CN Hoà Nhơn',
+        price: '45 triệu/tháng',
+        unitNote: 'Bàn giao ngay',
+        area: 3000,
+        legal: 'Tường rào bảo vệ sẵn',
+        desc: 'Mặt bằng trải cấp phối đá dăm lu lèn chắc chắn, ngay cửa ngõ Quốc lộ 14B.'
+      }
+    ];
+
+    // 4. Dữ liệu Tin tức
+    const NEWS_DATA = [
+      {
+        tag: 'Tiêu điểm hạ tầng',
+        date: '27/11/2026',
+        title: 'Đà Nẵng đẩy nhanh trục cảng Liên Chiểu & Khu thương mại tự do: Cú hích lớn cho Golden Hills và Vinhomes Hải Vân Bay',
+        body: [
+          'Khu vực Tây Bắc Đà Nẵng đang bước vào chu kỳ phát triển hạ tầng mạnh mẽ nhất thập kỷ. Việc đẩy nhanh tiến độ Cảng nước sâu Liên Chiểu cùng lộ trình hình thành Khu thương mại tự do đầu tiên tại Việt Nam tạo ra lực hút vốn FDI và đội ngũ chuyên gia quốc tế cực lớn.',
+          'Trong bức tranh đó, Golden Hills hưởng lợi trực tiếp về nhu cầu nhà ở thực và thương mại dịch vụ nhờ quỹ đất sạch, sổ đỏ sẵn có. Trong khi đó, Vinhomes Hải Vân Bay đóng vai trò biểu tượng du lịch nghỉ dưỡng hạng sang tại cửa ngõ vịnh biển.',
+          'Ở phía Tây Nam Hoà Vang, Cụm CN Hoà Nhơn hưởng lợi từ mạng lưới cao tốc La Sơn – Tuý Loan và Quốc lộ 14B nâng cấp, trở thành mắt xích kho vận không thể thiếu kết nối cảng biển với vùng kinh tế trọng điểm miền Trung.'
+        ]
+      },
+      {
+        tag: 'Golden Hills',
+        date: '25/11/2026',
+        title: 'Cập nhật thanh khoản phân khu A, B Golden Hills cuối năm: Tỷ suất lấp đầy dân cư tăng mạnh',
+        body: [
+          'Ghi nhận từ đội ngũ trinhhoaithuanland trong quý IV, lượng khách hàng mua để xây nhà an cư và mở văn phòng đại diện tại phân khu A và B Golden Hills tăng khoảng 20% so với đầu năm.',
+          'Các lô đất đường 7m5 có pháp lý sổ hồng sẵn luôn có thanh khoản cao nhất nhờ mức giá hợp lý và hạ tầng hoàn thiện đồng bộ.'
+        ]
+      },
+      {
+        tag: 'Vinhomes Hải Vân Bay',
+        date: '22/11/2026',
+        title: 'Sức hút mô hình đô thị nghỉ dưỡng Vịnh Hải Vân: Bất động sản hàng hiệu dẫn dắt dòng vốn',
+        body: [
+          'Sự khan hiếm của các quỹ đất sở hữu cả địa hình núi và vịnh biển biệt lập giúp các sản phẩm tại Vinhomes Hải Vân Bay được nhà đầu tư Hà Nội, TP.HCM và Việt kiều đặc biệt quan tâm.',
+          'Liên hệ trinhhoaithuanland để được cập nhật quy hoạch chi tiết và thông tin giỏ hàng chính thức sớm nhất.'
+        ]
+      },
+      {
+        tag: 'Cụm CN Hoà Nhơn',
+        date: '18/11/2026',
+        title: 'Nhu cầu thuê kho vận & nhà xưởng tại Cụm CN Hoà Nhơn tăng 25% nhờ kết nối Quốc lộ 14B',
+        body: [
+          'Với lợi thế nằm ngay trục giao thông huyết mạch đi Tây Nguyên và kết nối tuyến tránh Nam Hải Vân, Cụm CN Hoà Nhơn đang thu hút nhiều doanh nghiệp phân phối hàng tiêu dùng, vật liệu xây dựng và logistics tìm thuê mặt bằng dài hạn.'
+        ]
+      }
+    ];
+
+    let activeBuyProject = 'all';
+    let activeRentProject = 'all';
+    let currentSearchMode = 'buy';
+
+    // Render Card Helper
+    function createListingCardHTML(item, mode) {
+      const modeLabel = mode === 'buy' ? 'Mua Sản Phẩm' : 'Cho Thuê';
+      const modeClass = mode === 'buy' ? 'tag-buy' : 'tag-rent';
+      return `
+        <article class="listing-card">
+          <div class="listing-thumb">
+            <div class="listing-top-tags">
+              <span class="tag-mode ${modeClass}">${modeLabel}</span>
+              <span class="tag-project">${escapeHTML(item.project)}</span>
+            </div>
+            <div class="listing-price-box">
+              <strong>${escapeHTML(item.price)}</strong>
+              <span>${escapeHTML(item.unitNote)}</span>
+            </div>
+          </div>
+          <div class="listing-body">
+            <div class="listing-type">${escapeHTML(item.type)}</div>
+            <h3 class="listing-title">${escapeHTML(item.title)}</h3>
+            <div class="listing-meta">
+              <span>📐 ${escapeHTML(String(item.area))} m²</span>
+              <span>📍 ${escapeHTML(item.project)}</span>
+            </div>
+            <div class="listing-footer">
+              <span class="listing-legal">${escapeHTML(item.legal)}</span>
+              <button class="btn btn-navy" style="padding: 8px 14px; font-size: 0.85rem;" onclick="openListingModal('${item.id}', '${mode}')">
+                Chi tiết
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderBuyListings(keyword = '') {
+      const grid = document.getElementById('buyListingsGrid');
+      const typeFilter = document.getElementById('buyTypeFilter').value;
+      const kw = keyword.trim().toLowerCase();
+
+      const filtered = buyListings.filter(item => {
+        const matchProject = activeBuyProject === 'all' || item.project === activeBuyProject;
+        const matchType = typeFilter === 'all' || item.type === typeFilter;
+        const matchKw = !kw || item.title.toLowerCase().includes(kw) || item.project.toLowerCase().includes(kw) || item.desc.toLowerCase().includes(kw);
+        return matchProject && matchType && matchKw;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty-state">Chưa tìm thấy sản phẩm phù hợp với bộ lọc hiện tại. Vui lòng chọn "Tất cả dự án" hoặc liên hệ Hotline 0905.000.888 để nhận giỏ hàng kín.</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(item => createListingCardHTML(item, 'buy')).join('');
+    }
+
+    function renderRentListings(keyword = '') {
+      const grid = document.getElementById('rentListingsGrid');
+      const kw = keyword.trim().toLowerCase();
+
+      const filtered = rentListings.filter(item => {
+        const matchProject = activeRentProject === 'all' || item.project === activeRentProject;
+        const matchKw = !kw || item.title.toLowerCase().includes(kw) || item.project.toLowerCase().includes(kw) || item.desc.toLowerCase().includes(kw);
+        return matchProject && matchKw;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty-state">Chưa tìm thấy sản phẩm cho thuê phù hợp. Bạn có thể đăng tin nhu cầu hoặc gọi 0905.000.888.</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(item => createListingCardHTML(item, 'rent')).join('');
+    }
+
+    function filterBuyByProject(project, btnEl) {
+      activeBuyProject = project;
+      document.querySelectorAll('#buyProjectFilters .filter-pill').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      renderBuyListings();
+    }
+
+    function filterRentByProject(project, btnEl) {
+      activeRentProject = project;
+      document.querySelectorAll('#rentProjectFilters .filter-pill').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      renderRentListings();
+    }
+
+    function jumpToProjectListings(projectName) {
+      activeBuyProject = projectName;
+      document.querySelectorAll('#buyProjectFilters .filter-pill').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-project') === projectName);
+      });
+      renderBuyListings();
+      document.getElementById('mua-san-pham').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Search Tabs & Submission
+    function setSearchMode(mode, btn) {
+      currentSearchMode = mode;
+      document.querySelectorAll('.search-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function handleHeroSearch(e) {
+      e.preventDefault();
+      const kw = document.getElementById('searchKeyword').value;
+      const proj = document.getElementById('searchProject').value;
+      const type = document.getElementById('searchType').value;
+
+      if (currentSearchMode === 'project') {
+        if (proj === 'Golden Hills') openProjectModal('golden-hills');
+        else if (proj === 'Vinhomes Hải Vân Bay') openProjectModal('vinhomes-hai-van-bay');
+        else if (proj === 'Cụm CN Hoà Nhơn') openProjectModal('cum-cn-hoa-nhon');
+        else document.getElementById('du-an').scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+
+      if (currentSearchMode === 'rent') {
+        activeRentProject = proj;
+        document.querySelectorAll('#rentProjectFilters .filter-pill').forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-project') === proj);
+        });
+        renderRentListings(kw);
+        document.getElementById('thue').scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+
+      // Default: buy
+      activeBuyProject = proj;
+      document.getElementById('buyTypeFilter').value = type;
+      document.querySelectorAll('#buyProjectFilters .filter-pill').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-project') === proj);
+      });
+      renderBuyListings(kw);
+      document.getElementById('mua-san-pham').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Post Listing Form Handler
+    function handlePostSubmit(e) {
+      e.preventDefault();
+      const mode = document.querySelector('input[name="postMode"]:checked').value;
+      const project = document.getElementById('postProject').value;
+      const type = document.getElementById('postType').value;
+      const title = document.getElementById('postTitle').value.trim();
+      const price = document.getElementById('postPrice').value.trim();
+      const area = Number(document.getElementById('postArea').value);
+      const legal = document.getElementById('postLegal').value.trim() || 'Chính chủ xác thực';
+      const phone = document.getElementById('postPhone').value.trim();
+      const desc = document.getElementById('postDesc').value.trim() || 'Liên hệ trực tiếp để xem sản phẩm và thương lượng.';
+
+      const newItem = {
+        id: 'user-' + Date.now(),
+        project,
+        type,
+        title,
+        price,
+        unitNote: 'LH: ' + phone,
+        area,
+        legal,
+        desc
+      };
+
+      if (mode === 'buy') {
+        buyListings.unshift(newItem);
+        activeBuyProject = 'all';
+        document.querySelectorAll('#buyProjectFilters .filter-pill').forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-project') === 'all');
+        });
+        document.getElementById('buyTypeFilter').value = 'all';
+        renderBuyListings();
+        showToast('Đã đăng tin thành công vào mục Mua Sản Phẩm!');
+        document.getElementById('mua-san-pham').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        rentListings.unshift(newItem);
+        activeRentProject = 'all';
+        document.querySelectorAll('#rentProjectFilters .filter-pill').forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-project') === 'all');
+        });
+        renderRentListings();
+        showToast('Đã đăng tin thành công vào mục Thuê!');
+        document.getElementById('thue').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      e.target.reset();
+    }
+
+    // Modals
+    const modal = document.getElementById('detailModal');
+    const modalContent = document.getElementById('modalContent');
+
+    function openProjectModal(slug) {
+      const p = PROJECTS_DATA[slug];
+      if (!p) return;
+      modalContent.innerHTML = `
+        <span class="section-eyebrow" style="margin-bottom:10px;">${escapeHTML(p.category)}</span>
+        <h2 id="modalTitle" style="font-size:1.65rem; color:var(--navy); font-weight:800; margin-bottom:6px;">${escapeHTML(p.name)}</h2>
+        <p style="color:var(--mint-deep); font-weight:600; font-size:0.9rem; margin-bottom:18px;">📍 ${escapeHTML(p.location)}</p>
+        <div style="background:var(--blush); border:1px solid var(--gray); border-radius:12px; padding:16px; margin-bottom:18px; display:grid; gap:10px; font-size:0.92rem;">
+          <div><strong>Quy mô:</strong> ${escapeHTML(p.scale)}</div>
+          <div><strong>Loại hình sản phẩm:</strong> ${escapeHTML(p.products)}</div>
+          <div><strong>Pháp lý:</strong> ${escapeHTML(p.legal)}</div>
+        </div>
+        <h4 style="color:var(--navy); font-weight:700; margin-bottom:10px;">Điểm nổi bật đầu tư:</h4>
+        <ul style="padding-left:18px; color:var(--text-muted); display:grid; gap:8px; margin-bottom:22px; font-size:0.93rem;">
+          ${p.highlights.map(h => `<li>${escapeHTML(h)}</li>`).join('')}
+        </ul>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <button class="btn btn-mint" onclick="closeModal(); jumpToProjectListings('${p.name}')">Xem sản phẩm đang bán</button>
+          <a href="tel:0905000888" class="btn btn-navy">Gọi tư vấn: 0905.000.888</a>
+        </div>
+      `;
+      modal.classList.add('open');
+    }
+
+    function openListingModal(id, mode) {
+      const list = mode === 'buy' ? buyListings : rentListings;
+      const item = list.find(x => x.id === id);
+      if (!item) return;
+
+      modalContent.innerHTML = `
+        <span class="section-eyebrow" style="margin-bottom:10px;">${mode === 'buy' ? 'Mua Sản Phẩm' : 'Cho Thuê'} • ${escapeHTML(item.project)}</span>
+        <h2 id="modalTitle" style="font-size:1.45rem; color:var(--navy); font-weight:800; line-height:1.35; margin-bottom:12px;">${escapeHTML(item.title)}</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; background:var(--navy); color:#fff; padding:14px 18px; border-radius:12px; margin-bottom:18px;">
+          <div>
+            <div style="font-size:0.75rem; color:rgba(255,246,247,0.75);">Mức giá</div>
+            <strong style="font-size:1.35rem; color:var(--mint);">${escapeHTML(item.price)}</strong>
+          </div>
+          <div style="height:30px; width:1px; background:rgba(255,255,255,0.2);"></div>
+          <div>
+            <div style="font-size:0.75rem; color:rgba(255,246,247,0.75);">Diện tích</div>
+            <strong>${escapeHTML(String(item.area))} m²</strong>
+          </div>
+          <div style="height:30px; width:1px; background:rgba(255,255,255,0.2);"></div>
+          <div>
+            <div style="font-size:0.75rem; color:rgba(255,246,247,0.75);">Pháp lý / Tình trạng</div>
+            <strong>${escapeHTML(item.legal)}</strong>
+          </div>
+        </div>
+        <p style="color:var(--text-main); margin-bottom:20px; font-size:0.96rem;">${escapeHTML(item.desc)}</p>
+        <div style="background:var(--blush); border:1px solid var(--gray); padding:16px; border-radius:12px;">
+          <div style="font-weight:700; color:var(--navy); margin-bottom:8px;">Đăng ký xem thực tế & nhận hồ sơ pháp lý</div>
+          <form onsubmit="handleQuickInquiry(event)" style="display:flex; flex-wrap:wrap; gap:10px;">
+            <input type="tel" required class="form-control" style="flex:1; min-width:200px; background:#fff;" placeholder="Nhập SĐT / Zalo của bạn..." />
+            <button type="submit" class="btn btn-mint">Nhận thông tin ngay</button>
+          </form>
+        </div>
+      `;
+      modal.classList.add('open');
+    }
+
+    function openNewsModal(idx) {
+      const n = NEWS_DATA[idx];
+      if (!n) return;
+      modalContent.innerHTML = `
+        <span class="section-eyebrow" style="margin-bottom:10px;">${escapeHTML(n.tag)} • ${escapeHTML(n.date)}</span>
+        <h2 id="modalTitle" style="font-size:1.5rem; color:var(--navy); font-weight:800; line-height:1.35; margin-bottom:16px;">${escapeHTML(n.title)}</h2>
+        <div style="display:grid; gap:14px; color:var(--text-main); font-size:0.96rem; line-height:1.75; margin-bottom:22px;">
+          ${n.body.map(p => `<p>${escapeHTML(p)}</p>`).join('')}
+        </div>
+        <button class="btn btn-navy" onclick="closeModal()">Đóng bài viết</button>
+      `;
+      modal.classList.add('open');
+    }
+
+    function handleQuickInquiry(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('Đã tiếp nhận yêu cầu! Chuyên viên trinhhoaithuanland sẽ liên hệ trong ít phút.');
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Mobile Menu Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navMenu = document.getElementById('navMenu');
+    mobileToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navMenu.classList.remove('open'));
+    });
+
+    // Toast
+    function showToast(msg) {
+      const toast = document.getElementById('toastMsg');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3600);
+    }
+
+    // Khởi tạo danh sách ban đầu
+    renderBuyListings();
+    renderRentListings();
+  </script>
+</body>
+</html>
