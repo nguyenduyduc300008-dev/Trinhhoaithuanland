@@ -1424,6 +1424,10 @@
                 <span>Cụm CN Hoà Nhơn</span>
                 <span class="badge-dot"></span>
               </a>
+              <a href="./cum-cn-hoa-nhon.html" style="background: rgba(8,255,200,0.16); color: var(--navy-deep);">
+                <span>Bảng hàng 148 lô Hoà Nhơn</span>
+                <span style="font-size:0.72rem; color:var(--mint-deep);">Mới →</span>
+              </a>
             </div>
           </li>
           <li class="nav-item"><a href="#mua-san-pham" class="nav-link">Mua Sản Phẩm</a></li>
@@ -1692,7 +1696,7 @@
               </div>
               <div class="project-actions">
                 <button class="btn btn-navy" onclick="openProjectModal('cum-cn-hoa-nhon')">Chi tiết dự án</button>
-                <button class="btn btn-outline" onclick="jumpToProjectListings('Cụm CN Hoà Nhơn')">Xem giỏ hàng</button>
+                <a href="./cum-cn-hoa-nhon.html" class="btn btn-mint">Bảng hàng 148 lô</a>
               </div>
             </div>
           </article>
@@ -2465,7 +2469,7 @@
           ${p.highlights.map(h => `<li>${escapeHTML(h)}</li>`).join('')}
         </ul>
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
-          <button class="btn btn-mint" onclick="closeModal(); jumpToProjectListings('${p.name}')">Xem sản phẩm đang bán</button>
+          ${slug === 'cum-cn-hoa-nhon' ? '<a href="./cum-cn-hoa-nhon.html" class="btn btn-mint">Mở bảng hàng 148 lô →</a>' : `<button class="btn btn-mint" onclick="closeModal(); jumpToProjectListings('${p.name}')">Xem sản phẩm đang bán</button>`}
           <a href="tel:0905000888" class="btn btn-navy">Gọi tư vấn: 0905.000.888</a>
         </div>
       `;
